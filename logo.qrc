@@ -1,0 +1,14 @@
+<RCC>
+  <qresource prefix="play_started">
+    <file>images/play_started.png</file>
+  </qresource>
+  <qresource prefix="play_stopped">
+    <file>images/play_stopped.png</file>
+  </qresource>
+  <qresource prefix="rec_started">
+    <file>images/record_started.png</file>
+  </qresource>
+  <qresource prefix="rec_stopped">
+    <file>images/record_stopped.png</file>
+  </qresource>
+</RCC>

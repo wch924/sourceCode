@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1300</width>
+    <height>700</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout" stretch="1,8">
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout" stretch="0,6,6">
+      <item>
+       <widget class="QGroupBox" name="groupBox_2">
+        <property name="title">
+         <string>Noitom</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout_2">
+         <item row="0" column="0">
+          <widget class="QPushButton" name="noitom_connect_start">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="text">
+            <string>Connect 
+ and Start</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="groupBox">
+        <property name="title">
+         <string>Polar H10</string>
+        </property>
+        <layout class="QGridLayout" name="gridLayout">
+         <item row="1" column="0">
+          <widget class="QPushButton" name="polar_connect">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="text">
+            <string>Connect</string>
+           </property>
+          </widget>
+         </item>
+         <item row="1" column="1">
+          <widget class="QPushButton" name="polar_disconnect">
+           <property name="text">
+            <string>Disconnect</string>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QComboBox" name="device_list">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+          </widget>
+         </item>
+         <item row="0" column="0">
+          <widget class="QPushButton" name="polar_scan">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Minimum" vsizetype="Minimum">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="text">
+            <string>Scan</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="groupBox_3">
+        <property name="title">
+         <string>Record</string>
+        </property>
+        <layout class="QHBoxLayout" name="horizontalLayout_3">
+         <item>
+          <widget class="QPushButton" name="record">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="toolTip">
+            <string>start record</string>
+           </property>
+           <property name="text">
+            <string/>
+           </property>
+           <property name="icon">
+            <iconset resource="logo.qrc">
+             <normaloff>:/rec_stopped/images/record_stopped.png</normaloff>:/rec_stopped/images/record_stopped.png</iconset>
+           </property>
+           <property name="iconSize">
+            <size>
+             <width>40</width>
+             <height>40</height>
+            </size>
+           </property>
+           <property name="flat">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QLineEdit" name="file_path">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>40</height>
+            </size>
+           </property>
+           <property name="font">
+            <font>
+             <family>Fira YaHei (WFM)</family>
+             <pointsize>12</pointsize>
+            </font>
+           </property>
+           <property name="placeholderText">
+            <string>Select a file folder</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QToolButton" name="select_file">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>40</height>
+            </size>
+           </property>
+           <property name="toolTip">
+            <string>Select a filefolder</string>
+           </property>
+           <property name="text">
+            <string>...</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QFrame" name="frame">
+      <property name="frameShape">
+       <enum>QFrame::Shape::StyledPanel</enum>
+      </property>
+      <property name="frameShadow">
+       <enum>QFrame::Shadow::Raised</enum>
+      </property>
+      <layout class="QHBoxLayout" name="horizontalLayout_2" stretch="5,5">
+       <item>
+        <layout class="QVBoxLayout" name="verticalLayout_30" stretch="1,5,5">
+         <item>
+          <widget class="QTabWidget" name="SensorDataTab">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="Expanding" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
+           </property>
+           <property name="minimumSize">
+            <size>
+             <width>0</width>
+             <height>1</height>
+            </size>
+           </property>
+           <property name="contextMenuPolicy">
+            <enum>Qt::ContextMenuPolicy::NoContextMenu</enum>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">background-color: rgb(255, 255, 255)</string>
+           </property>
+           <property name="currentIndex">
+            <number>0</number>
+           </property>
+           <property name="tabBarAutoHide">
+            <bool>false</bool>
+           </property>
+           <widget class="QWidget" name="Hips">
+            <attribute name="title">
+             <string>0.Hips</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_3"/>
+           </widget>
+           <widget class="QWidget" name="RightUpLeg">
+            <attribute name="title">
+             <string>1.RightUpLeg</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_4"/>
+           </widget>
+           <widget class="QWidget" name="RightLeg">
+            <attribute name="title">
+             <string>2.RightLeg</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_5"/>
+           </widget>
+           <widget class="QWidget" name="RightFoot">
+            <attribute name="title">
+             <string>3.RightFoot</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_6"/>
+           </widget>
+           <widget class="QWidget" name="LeftUpLeg">
+            <attribute name="title">
+             <string>4.LeftUpLeg</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_7"/>
+           </widget>
+           <widget class="QWidget" name="LeftLeg">
+            <attribute name="title">
+             <string>5.LeftLeg</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_8"/>
+           </widget>
+           <widget class="QWidget" name="LeftFoot">
+            <attribute name="title">
+             <string>6.LeftFoot</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_9"/>
+           </widget>
+           <widget class="QWidget" name="Spine">
+            <attribute name="title">
+             <string>9.Spine</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_10"/>
+           </widget>
+           <widget class="QWidget" name="Head">
+            <attribute name="title">
+             <string>12.Head</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_11"/>
+           </widget>
+           <widget class="QWidget" name="RightShoulder">
+            <attribute name="title">
+             <string>13.RightShoulder</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_29"/>
+           </widget>
+           <widget class="QWidget" name="RightUpArm">
+            <attribute name="title">
+             <string>14.RightUpArm</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_21"/>
+           </widget>
+           <widget class="QWidget" name="RightForeArm">
+            <attribute name="title">
+             <string>15.RightForeArm</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_22"/>
+           </widget>
+           <widget class="QWidget" name="RightHand">
+            <attribute name="title">
+             <string>16.RightHand</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_23"/>
+           </widget>
+           <widget class="QWidget" name="RightThumb">
+            <attribute name="title">
+             <string>18.RightThumb</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_28"/>
+           </widget>
+           <widget class="QWidget" name="RightIndex">
+            <attribute name="title">
+             <string>22.RightIndex</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_24"/>
+           </widget>
+           <widget class="QWidget" name="RightMiddle">
+            <attribute name="title">
+             <string>26.RightMiddle</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_25"/>
+           </widget>
+           <widget class="QWidget" name="RightRing">
+            <attribute name="title">
+             <string>30.RightRing</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_27"/>
+           </widget>
+           <widget class="QWidget" name="RightPinky">
+            <attribute name="title">
+             <string>34.RightPinky</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_26"/>
+           </widget>
+           <widget class="QWidget" name="LeftShoulder">
+            <attribute name="title">
+             <string>36.LeftShoulder</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_18"/>
+           </widget>
+           <widget class="QWidget" name="LeftUpArm">
+            <attribute name="title">
+             <string>37.LeftUpArm</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_20"/>
+           </widget>
+           <widget class="QWidget" name="LeftForeArm">
+            <attribute name="title">
+             <string>38.LeftForeArm</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_12"/>
+           </widget>
+           <widget class="QWidget" name="LeftHand">
+            <attribute name="title">
+             <string>39.LeftHand</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_13"/>
+           </widget>
+           <widget class="QWidget" name="LeftThumb">
+            <attribute name="title">
+             <string>41.LeftThumb</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_19"/>
+           </widget>
+           <widget class="QWidget" name="LeftIndex">
+            <attribute name="title">
+             <string>45.LeftIndex</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_14"/>
+           </widget>
+           <widget class="QWidget" name="LeftMiddle">
+            <attribute name="title">
+             <string>49.LeftMiddle</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_15"/>
+           </widget>
+           <widget class="QWidget" name="LeftRing">
+            <attribute name="title">
+             <string>53.LeftRing</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_17"/>
+           </widget>
+           <widget class="QWidget" name="LeftPinky">
+            <attribute name="title">
+             <string>57.LeftPinky</string>
+            </attribute>
+            <layout class="QVBoxLayout" name="verticalLayout_16"/>
+           </widget>
+          </widget>
+         </item>
+         <item>
+          <widget class="MyFigure" name="pos_plot" native="true"/>
+         </item>
+         <item>
+          <widget class="MyFigure" name="rot_plot" native="true"/>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QFrame" name="frame_2">
+         <property name="styleSheet">
+          <string notr="true">background-color: rgb(255, 255, 255);</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::Shape::StyledPanel</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Shadow::Raised</enum>
+         </property>
+         <layout class="QVBoxLayout" name="verticalLayout_2">
+          <item>
+           <widget class="MyFigure" name="ECG_plot" native="true"/>
+          </item>
+          <item>
+           <widget class="MyFigure" name="IBI_plot" native="true"/>
+          </item>
+         </layout>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1300</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <customwidgets>
+  <customwidget>
+   <class>MyFigure</class>
+   <extends>QWidget</extends>
+   <header>FigureCanvas</header>
+   <container>1</container>
+  </customwidget>
+ </customwidgets>
+ <resources>
+  <include location="logo.qrc"/>
+ </resources>
+ <connections/>
+</ui>
